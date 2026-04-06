@@ -25,7 +25,7 @@
         android:layout_width="411dp"
         android:layout_height="72dp"
         android:fontFamily="@font/poppins_bold"
-        android:text="Register On DeTox"
+        android:text="Register On Rohan Singh"
         android:textSize="30dp"
         android:layout_marginLeft="50dp"
         android:layout_marginTop="10dp"

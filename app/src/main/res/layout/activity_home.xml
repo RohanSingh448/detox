@@ -12,7 +12,7 @@
         android:layout_width="412dp"
         android:layout_height="74dp"
         android:fontFamily="@font/poppins_bold"
-        android:text="Welcome To DeTox"
+        android:text="Welcome To Rohan Singh"
         android:textSize="35dp"
         android:gravity="left"
         android:layout_marginLeft="22dp"
