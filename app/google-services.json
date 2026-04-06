@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "18663393411",
+    "project_id": "detox-c7038",
+    "storage_bucket": "detox-c7038.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:18663393411:android:3557a70545ff0348fdf3b6",
+        "android_client_info": {
+          "package_name": "org.tensorflow.lite.examples.classification"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "18663393411-61ncdj4hh4m560j5phccomns5h2a34n7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "org.tensorflow.lite.examples.classification",
+            "certificate_hash": "2f084af99ca7ec5ea959affc968d80958dec31dd"
+          }
+        },
+        {
+          "client_id": "18663393411-msk668ipc95ojpr5lcpjflv3r3h22m15.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDkeNswZPnoDNmE89yphyLQfvywR-i5908"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "18663393411-msk668ipc95ojpr5lcpjflv3r3h22m15.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
